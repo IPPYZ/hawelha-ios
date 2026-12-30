@@ -26,7 +26,7 @@ jobs:
           xcrun safari-web-extension-converter ./extension \
             --project-location . \
             --app-name Hawelha \
-            --bundle-identifier com.ippyz.hawelha \
+            --bundle-identifier com.ippyz.Hawelha \
             --ios-only \
             --no-open \
             --no-prompt \
