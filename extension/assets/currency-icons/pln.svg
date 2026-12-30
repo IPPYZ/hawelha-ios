@@ -1,0 +1,6 @@
+<!-- Hawelha 1.0.0 | Integration copyright © 2026 Hawelha. -->
+<!-- Glyph outlines derived from IBM Plex Sans Arabic under SIL OFL 1.1. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Polish Zloty PLN" data-symbol="zł">
+  <path d="M37 0V102L308 421H46V522H458V423L185 102H465V0Z" transform="translate(4.46486 56.00000) scale(0.0648649 -0.0648649)"/>
+  <path d="M276 0H208Q142 0 110.5 33.0Q79 66 79 126V304L4 279V376L79 401V740H207V443L310 477V380L207 346V102H276Z" transform="translate(37.02703 56.00000) scale(0.0648649 -0.0648649)"/>
+</svg>

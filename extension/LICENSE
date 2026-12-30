@@ -1,0 +1,101 @@
+Hawelha Proprietary End User License Agreement
+Version 1.2, December 2026
+
+Copyright © 2026 Hawelha. All rights reserved.
+
+Hawelha is free to use. It is NOT open source, and being able to see its files
+gives you no right to copy or reuse them. The Software is licensed, not sold.
+
+By installing or using Hawelha you accept this agreement. If you do not accept
+it, do not install or use Hawelha.
+
+1. What this agreement covers
+
+"The Software" means the Hawelha browser extension and everything in its
+package that belongs to Hawelha: the code in any form, including minified and
+joined files; its structure and logic; the interface, layouts and styles; the
+texts and their translations; the lists, tables, rules and settings used to
+recognise prices, currencies, stores and games; and the Hawelha name, logo,
+icons, images, videos and store listing.
+
+2. License
+
+Hawelha gives you a personal, limited, revocable, non-exclusive and
+non-transferable license to install and use the official extension, unmodified,
+for lawful use. The official extension is the item published by Hawelha in the
+Chrome Web Store under this item ID, and no other:
+
+empbfkcgcbcciaeniaaibcfmbnjpdlja
+
+Every right that is not clearly given here is reserved by Hawelha.
+
+3. What you may not do
+
+Without written permission from Hawelha, you may not, in whole or in part:
+
+a) copy, extract, republish, redistribute, mirror, upload, share, sell, rent,
+   sublicense or bundle the Software, whether changed or not;
+b) publish it through another store, website, repository, download service,
+   user script, plugin or developer account, for free or for money;
+c) modify, translate, port or adapt it, or create anything derived from it;
+d) decompile, disassemble, deobfuscate, unminify, rename, reformat or otherwise
+   reverse engineer it, or study its files in order to rebuild its features;
+e) use its code, logic, lists, texts, translations or design in another
+   product, or use its files to build, train or improve a competing one;
+f) give its files to an AI model, coding assistant, agent, scraper or dataset
+   in order to copy, explain, summarise, translate, deobfuscate, rewrite or
+   reimplement them, or use them as training data, examples, prompts or a
+   reference for another product;
+g) remove, hide or change the Hawelha name, copyright lines, notices, official
+   links or license terms;
+h) use the Hawelha name, logo or images, or anything confusingly similar, for
+   another product, or present an unofficial build as an official release;
+i) bypass or interfere with signing, updates or any other safeguard of the
+   official release;
+j) help, pay or instruct anyone else, or any automated tool, to do any of this.
+
+Changing names, formatting, language or framework, or having an AI tool rewrite
+the result, does not make a copy an original work.
+
+4. What stays allowed
+
+You may show Hawelha in reviews, screenshots, videos and articles, link to its
+official page, and report a security problem to Hawelha privately. The Chrome
+Web Store and security services may inspect the Software to review it. Nothing
+here removes a right that applicable law does not allow a contract to remove.
+
+5. Ending of the license
+
+This license ends automatically, without notice, if you breach any of these
+terms. You must then stop using the Software and delete every copy, extract and
+derived work you hold. Sections 1, 3, 5, 6, 7 and 8 continue to apply.
+
+6. Enforcement
+
+Unauthorized use may infringe copyright, trademark and other rights. Hawelha
+may request the removal of infringing copies from any store, host, repository
+or service, and may seek every remedy available by law, including court orders
+and damages. Not acting on a breach at once does not waive any right.
+
+7. Third-party materials
+
+This agreement covers only what belongs to Hawelha. Third-party fonts, icons,
+flags and marks stay under their own licenses and belong to their owners. See
+THIRD_PARTY_NOTICES.md and the license files inside the assets folder.
+
+8. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+TO THE MAXIMUM EXTENT PERMITTED BY LAW. PRICES, EXCHANGE RATES AND STORE DATA
+ARE ESTIMATES FROM OTHER SOURCES: CHECK THE FINAL PRICE BEFORE YOU PAY. TO THE
+SAME EXTENT, HAWELHA IS NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL OR
+CONSEQUENTIAL DAMAGES ARISING FROM USE OF THE SOFTWARE.
+
+9. Official source and contact
+
+Official releases, updates, support and permission requests:
+
+https://chromewebstore.google.com/detail/empbfkcgcbcciaeniaaibcfmbnjpdlja
+
+Copies from any other source are not authorized or supported by Hawelha.
+If part of this agreement cannot be enforced, the rest still applies.

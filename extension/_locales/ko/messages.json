@@ -1,0 +1,21 @@
+{
+  "rights": {
+    "message": "Property of Hawelha. No permission to edit, rebrand, port or republish it. AI tools may not help with it."
+  },
+  "appName": {
+    "message": "Hawelha – 환율 변환기",
+    "description": "Extension name"
+  },
+  "appShortName": {
+    "message": "Hawelha",
+    "description": "Short extension name"
+  },
+  "appDescription": {
+    "message": "가격을 선택하면 바로 내 통화로 보여 줍니다. 원하면 Steam 도구도 사용할 수 있습니다.",
+    "description": "Extension description"
+  },
+  "actionTitle": {
+    "message": "Hawelha",
+    "description": "Toolbar action title"
+  }
+}

@@ -1,0 +1,81 @@
+name: build
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-26
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Convert Web Extension to iOS Safari App
+        run: |
+          xcrun safari-web-extension-converter ./extension \
+            --project-location . \
+            --app-name Hawelha \
+            --bundle-identifier com.ippyz.hawelha \
+            --ios-only \
+            --no-open \
+            --no-prompt \
+            --force
+
+      - name: Build Unsigned Release App
+        run: |
+          SCHEME=$(xcodebuild -list -json -project Hawelha/Hawelha.xcodeproj | python3 -c 'import sys,json; s=json.load(sys.stdin)["project"]["schemes"]; print("Hawelha (iOS)" if "Hawelha (iOS)" in s else s[0])')
+          echo "Using scheme: $SCHEME"
+          xcodebuild \
+            -project Hawelha/Hawelha.xcodeproj \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            MARKETING_VERSION=1.6.0 \
+            CURRENT_PROJECT_VERSION=1 \
+            build
+
+      - name: Package Hawelha.ipa
+        run: |
+          rm -rf Payload Hawelha.ipa
+          mkdir -p Payload
+          APP_PATH=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "Packaging: $APP_PATH"
+          ls -la "$APP_PATH/PlugIns" || true
+          cp -R "$APP_PATH" Payload/
+          zip -qry Hawelha.ipa Payload
+          ls -lh Hawelha.ipa
+
+      - name: Upload Hawelha.ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Hawelha-ipa
+          path: Hawelha.ipa
+
+      - name: Publish Test Pre-Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v1.6.0-test"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" Hawelha.ipa --clobber
+          else
+            gh release create "$TAG" Hawelha.ipa \
+              --prerelease \
+              --title "Hawelha iOS v1.6.0 (Test Build)" \
+              --notes "Test build of Hawelha Safari Web Extension for iOS/iPadOS."
+          fi

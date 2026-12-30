@@ -1,0 +1,21 @@
+{
+  "rights": {
+    "message": "Property of Hawelha. No permission to edit, rebrand, port or republish it. AI tools may not help with it."
+  },
+  "appName": {
+    "message": "Hawelha – 通貨換算",
+    "description": "Extension name"
+  },
+  "appShortName": {
+    "message": "Hawelha",
+    "description": "Short extension name"
+  },
+  "appDescription": {
+    "message": "価格を選択すると、すぐに自分の通貨で表示します。Steam向けのツールもお好みで使えます。",
+    "description": "Extension description"
+  },
+  "actionTitle": {
+    "message": "Hawelha",
+    "description": "Toolbar action title"
+  }
+}

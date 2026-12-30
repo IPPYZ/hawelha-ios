@@ -1,0 +1,170 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_appName__",
+  "short_name": "__MSG_appShortName__",
+  "version": "1.6.0",
+  "version_name": "1.6.0",
+  "description": "__MSG_appDescription__",
+  "default_locale": "en",
+  "homepage_url": "https://extensions.loaderly.app/hawelha/",
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://cdn.jsdelivr.net/*",
+    "https://latest.currency-api.pages.dev/*",
+    "https://store.steampowered.com/*",
+    "https://steamcommunity.com/*",
+    "https://help.steampowered.com/*",
+    "https://api.steampowered.com/*",
+    "https://*.gamebillet.com/*",
+    "https://*.wingamestore.com/*",
+    "https://*.indiegala.com/*",
+    "https://*.eneba.com/*",
+    "https://*.k4g.com/*",
+    "https://*.driffle.com/*",
+    "https://*.gameseal.com/*",
+    "https://*.instant-gaming.com/*"
+  ],
+  "background": {
+    "service_worker": "src/service-worker.js"
+  },
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "assets/icon-16.png",
+      "24": "assets/icon-24.png",
+      "32": "assets/icon-32.png"
+    }
+  },
+  "options_ui": {
+    "page": "src/options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/currency-icons/*.svg",
+        "assets/icons/*.svg",
+        "assets/flags/*.svg",
+        "assets/fonts/*.woff2",
+        "assets/stores/*.png",
+        "src/locales/*.json",
+        "src/popup.html",
+        "src/steam-page-bridge.js"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "file:///*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "file:///*"
+      ],
+      "js": [
+        "src/content-script.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false,
+      "exclude_matches": [
+        "https://store.steampowered.com/*",
+        "https://steamcommunity.com/*",
+        "https://checkout.steampowered.com/checkout*",
+        "https://*.fanatical.com/*",
+        "https://*.greenmangaming.com/*",
+        "https://*.gamebillet.com/*",
+        "https://*.wingamestore.com/*",
+        "https://*.indiegala.com/*",
+        "https://*.gamesplanet.com/*",
+        "https://*.humblebundle.com/*",
+        "https://*.2game.com/*",
+        "https://*.joybuggy.com/*",
+        "https://*.eneba.com/*",
+        "https://*.g2a.com/*",
+        "https://*.kinguin.net/*",
+        "https://*.gamivo.com/*",
+        "https://*.k4g.com/*",
+        "https://*.driffle.com/*",
+        "https://*.gameseal.com/*",
+        "https://*.instant-gaming.com/*"
+      ]
+    },
+    {
+      "matches": [
+        "https://store.steampowered.com/*",
+        "https://steamcommunity.com/*"
+      ],
+      "css": [
+        "src/steam.css"
+      ],
+      "js": [
+        "src/steam-content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://checkout.steampowered.com/checkout*"
+      ],
+      "css": [
+        "src/steam.css"
+      ],
+      "js": [
+        "src/steam-gift-checkout.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://*.fanatical.com/*",
+        "https://*.greenmangaming.com/*",
+        "https://*.gamebillet.com/*",
+        "https://*.wingamestore.com/*",
+        "https://*.indiegala.com/*",
+        "https://*.gamesplanet.com/*",
+        "https://*.humblebundle.com/*",
+        "https://*.2game.com/*",
+        "https://*.joybuggy.com/*",
+        "https://*.eneba.com/*",
+        "https://*.g2a.com/*",
+        "https://*.kinguin.net/*",
+        "https://*.gamivo.com/*",
+        "https://*.k4g.com/*",
+        "https://*.driffle.com/*",
+        "https://*.gameseal.com/*",
+        "https://*.instant-gaming.com/*"
+      ],
+      "js": [
+        "src/key-store-card.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://x.com/intent/*"
+      ],
+      "js": [
+        "src/x-share.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
